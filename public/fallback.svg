@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#e8e3d8"/>
+  <ellipse cx="400" cy="500" rx="150" ry="20" fill="#c9c2b4"/>
+  <path d="M350 190 L450 190 L450 250 Q560 450 450 490 L350 490 Q240 450 350 250 Z" fill="#858e70"/>
+  <text x="400" y="100" text-anchor="middle" font-family="Georgia" font-size="42" fill="#414b35">Maison &amp; Co.</text>
+</svg>
